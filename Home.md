@@ -1,6 +1,6 @@
-## Natural Language Processing and Manipulation
+## Natural Language Processing and Manipulation (WIP)
 
-- [Natural language processing](https://github.com/pharo-ai/ai/wiki/Natural-Language-Processing)
+- [Natural language processing](https://github.com/pharo-ai/ai/wiki/Natural-Language-Processing) 
 - Term Frequency - Inverse Document Frequency
 - N-gram Model
 - Spelling correction
@@ -12,24 +12,23 @@
 - Normalization
 - Shingles Similarity
 - Random Partitioner
-- A Priori algorithm for data mining
+- A Priori algorithm for Data Mining
 
 ## Machine Learning
 
-### Linear models
+### Prediction
 
 - Linear regression
-- Logistic regression
 
 ### Classification
 
 - Hierarchical Clustering
 - Logistic regression
-- K Means
-- K-Nearest Neighbours
-- Naive Bayes Classifier
 - Decision Tree Model
-- Gaussian Mixture Model
+- Naive Bayes Classifier
+- K Means 
+- K-Nearest Neighbours (WIP)
+- Gaussian Mixture Model (WIP)
 
 ## Graphs
 
