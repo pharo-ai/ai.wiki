@@ -7,7 +7,7 @@ Normalization is a technique often applied as part of data preparation for machi
 - [What is normalization](#what-is-normalization)
 - [Min-Max Normalization (a.k.a. Rescaling)](#min-max-normalization-aka-rescaling)
 - [Standardization](#standardization)
- -[How to use it - API](#how-to-use-it---API)
+- [How to use it - API](#how-to-use-it---API)
 - [How to define new normalization strategies](#how-to-define-new-normalization-strategies)
 
 ## What is normalization
