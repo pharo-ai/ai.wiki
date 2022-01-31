@@ -22,7 +22,7 @@ _Note that we are currently working on this project so we will be implementing m
   - Manhattan distance, also known as City Block Distance.
   - Cosine similarity, note this is not the same as TF-IDF.
   - Levenshtein distance
-  - Kendall Tau distance
+  - Kendall Tau distance (with and without normalization)
   - Szymkiewicz-Simpson coefficient
 
 All the distances are implemented the strategy design pattern. They have the same API.
